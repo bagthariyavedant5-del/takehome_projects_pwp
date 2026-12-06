@@ -1,0 +1,93 @@
+============================================================
+                  IPL MATCH ANALYZER REPORT                 
+============================================================
+
+1. DATASET OVERVIEW
+Total rows: 1095
+Total columns: 20
+Decided matches (with winner): 1090
+No-result matches (excluded from Win%): 5
+Seasons covered (17): 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024
+Column names: id, season, city, date, match_type, player_of_match, venue, team1, team2, toss_winner, toss_decision, winner, result, result_margin, target_runs, target_overs, super_over, method, umpire1, umpire2
+
+Missing values (raw dataset):
+  - id (int64): 0 missing
+  - season (str): 0 missing
+  - city (str): 51 missing
+  - date (str): 0 missing
+  - match_type (str): 0 missing
+  - player_of_match (str): 5 missing
+  - venue (str): 0 missing
+  - team1 (str): 0 missing
+  - team2 (str): 0 missing
+  - toss_winner (str): 0 missing
+  - toss_decision (str): 0 missing
+  - winner (str): 5 missing
+  - result (str): 0 missing
+  - result_margin (float64): 19 missing
+  - target_runs (float64): 3 missing
+  - target_overs (float64): 3 missing
+  - super_over (str): 0 missing
+  - method (str): 1074 missing
+  - umpire1 (str): 0 missing
+  - umpire2 (str): 0 missing
+
+2. TEAM PERFORMANCE (Sorted by Wins / Win%)
+Team                             Played      Won      Win%
+----------------------------------------------------------
+Mumbai Indians                      261      144    55.17%
+Chennai Super Kings                 237      138    58.23%
+Kolkata Knight Riders               251      131    52.19%
+Royal Challengers Bengaluru         252      123    48.81%
+Delhi Capitals                      250      115    46.00%
+Rajasthan Royals                    219      112    51.14%
+Punjab Kings                        246      112    45.53%
+Sunrisers Hyderabad                 182       88    48.35%
+Deccan Chargers                      75       29    38.67%
+Gujarat Titans                       45       28    62.22%
+Lucknow Super Giants                 43       24    55.81%
+Rising Pune Supergiant               30       15    50.00%
+Gujarat Lions                        30       13    43.33%
+Pune Warriors                        45       12    26.67%
+Kochi Tuskers Kerala                 14        6    42.86%
+
+3. TOSS ANALYSIS
+Matches with a winner: 1090
+Toss winner won the match: 554
+Toss winner lost the match: 536
+Toss winner win percentage: 50.83%
+
+4. TOP 10 PLAYER OF THE MATCH WINNERS
+Rank   Player                         Awards
+--------------------------------------------
+1      AB de Villiers                     25
+2      CH Gayle                           22
+3      RG Sharma                          19
+4      DA Warner                          18
+5      V Kohli                            18
+6      MS Dhoni                           17
+7      SR Watson                          16
+8      YK Pathan                          16
+9      RA Jadeja                          16
+10     SP Narine                          15
+
+5. MATCHES PLAYED PER SEASON
+Season      Matches
+--------------------
+2008             58
+2009             57
+2010             60
+2011             73
+2012             74
+2013             76
+2014             60
+2015             59
+2016             60
+2017             59
+2018             60
+2019             60
+2020             60
+2021             60
+2022             74
+2023             74
+2024             71

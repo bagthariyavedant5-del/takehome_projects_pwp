@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Diya",
+    "escape_time": 14.82,
+    "penalties": 0,
+    "date": "05-12-2026"
+  },
+  {
+    "name": "Kabir",
+    "escape_time": 21.45,
+    "penalties": 10,
+    "date": "05-12-2026"
+  },
+  {
+    "name": "Meera",
+    "escape_time": 26.1,
+    "penalties": 0,
+    "date": "05-12-2026"
+  },
+  {
+    "name": "Aarav",
+    "escape_time": 30.02,
+    "penalties": 30,
+    "date": "06-12-2026"
+  },
+  {
+    "name": "Rohan",
+    "escape_time": 38.75,
+    "penalties": 20,
+    "date": "05-12-2026"
+  }
+]

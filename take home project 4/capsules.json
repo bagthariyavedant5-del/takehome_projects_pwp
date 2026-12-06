@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Today Reflection",
+    "message": "A reminder to celebrate small daily wins and stay curious.",
+    "unlock_date": "06-12-2026"
+  },
+  {
+    "title": "New Year Milestone",
+    "message": "Write down three big goals you accomplished this month.",
+    "unlock_date": "07-12-2026"
+  },
+  {
+    "title": "Summer Check-In",
+    "message": "Check how far your Python portfolio and projects have come!",
+    "unlock_date": "05-01-2027"
+  },
+  {
+    "title": "Annual Time Capsule",
+    "message": "Read this in four months and reflect on your biggest growth.",
+    "unlock_date": "05-04-2027"
+  }
+]

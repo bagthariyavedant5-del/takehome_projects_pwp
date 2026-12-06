@@ -1,0 +1,147 @@
+============================================================
+                  TEXT FILE ANALYZER REPORT                 
+============================================================
+Source File : sample.txt
+Generated   : 2026-12-06 13:25:15
+
+1. FILE STATISTICS
+Lines      : 7
+Words      : 149
+Characters : 1127
+
+2. UNIQUE WORDS (120)
+a, about, accurate, aligned, analysis, and, any, as, at, automated, automation, be, because, before, beginners, behaves, bug, building, can, carefully, cases, casing, clean, clear, code, collaboration, command-line, consistently, contact, data, deploying, design, developers, documentation, during, easy, edge, empty, engineering, ensure, every, everyone, example, experienced, external, files, find, for, group, guidelines, handle, in, integration, interpret, is, keep, language, lead, learn, like, logs, marks, may, milestones, mixed, modular, on, or, our, partners, powerful, predictably, processing, production, programming, progress, project, punctuation, python, questions, quickly, readable, release, reliable, rely, remain, repeated, reports, resulting, save, schedules, science, sent, shares, software, such, summaries, syntax, team, test, testing, text, that, the, thorough, time, to, tool, tools, triage, used, utility, valuable, verification, weekly, when, while, widely, with, words
+
+3. TOP 5 MOST FREQUENT WORDS
+  1. and                  10
+  2. python               6
+  3. to                   4
+  4. for                  3
+  5. clean                2
+
+4. FULL WORD FREQUENCY
+  and                  : 10
+  python               : 6
+  to                   : 4
+  for                  : 3
+  clean                : 2
+  developers           : 2
+  easy                 : 2
+  engineering          : 2
+  in                   : 2
+  is                   : 2
+  on                   : 2
+  text                 : 2
+  the                  : 2
+  tools                : 2
+  a                    : 1
+  about                : 1
+  accurate             : 1
+  aligned              : 1
+  analysis             : 1
+  any                  : 1
+  as                   : 1
+  at                   : 1
+  automated            : 1
+  automation           : 1
+  be                   : 1
+  because              : 1
+  before               : 1
+  beginners            : 1
+  behaves              : 1
+  bug                  : 1
+  building             : 1
+  can                  : 1
+  carefully            : 1
+  cases                : 1
+  casing               : 1
+  clear                : 1
+  code                 : 1
+  collaboration        : 1
+  command-line         : 1
+  consistently         : 1
+  contact              : 1
+  data                 : 1
+  deploying            : 1
+  design               : 1
+  documentation        : 1
+  during               : 1
+  edge                 : 1
+  empty                : 1
+  ensure               : 1
+  every                : 1
+  everyone             : 1
+  example              : 1
+  experienced          : 1
+  external             : 1
+  files                : 1
+  find                 : 1
+  group                : 1
+  guidelines           : 1
+  handle               : 1
+  integration          : 1
+  interpret            : 1
+  keep                 : 1
+  language             : 1
+  lead                 : 1
+  learn                : 1
+  like                 : 1
+  logs                 : 1
+  marks                : 1
+  may                  : 1
+  milestones           : 1
+  mixed                : 1
+  modular              : 1
+  or                   : 1
+  our                  : 1
+  partners             : 1
+  powerful             : 1
+  predictably          : 1
+  processing           : 1
+  production           : 1
+  programming          : 1
+  progress             : 1
+  project              : 1
+  punctuation          : 1
+  questions            : 1
+  quickly              : 1
+  readable             : 1
+  release              : 1
+  reliable             : 1
+  rely                 : 1
+  remain               : 1
+  repeated             : 1
+  reports              : 1
+  resulting            : 1
+  save                 : 1
+  schedules            : 1
+  science              : 1
+  sent                 : 1
+  shares               : 1
+  software             : 1
+  such                 : 1
+  summaries            : 1
+  syntax               : 1
+  team                 : 1
+  test                 : 1
+  testing              : 1
+  that                 : 1
+  thorough             : 1
+  time                 : 1
+  tool                 : 1
+  triage               : 1
+  used                 : 1
+  utility              : 1
+  valuable             : 1
+  verification         : 1
+  weekly               : 1
+  when                 : 1
+  while                : 1
+  widely               : 1
+  with                 : 1
+  words                : 1
+
+5. EXTRACTED EMAIL IDs (3)
+  - alex.mercer@devstudio.org
+  - qa.team@northstar-labs.com
+  - support@cloudbridge.io
